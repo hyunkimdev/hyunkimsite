@@ -26,12 +26,12 @@ const pretendard = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "웹개발자인데, 마케터입니다 — 김현",
+  title: "김현 — 웹개발 & 마케터",
   description:
     "웹사이트 제작부터 SEO, 광고 운영까지",
   metadataBase: new URL("https://hyunkim.site"),
   openGraph: {
-    title: "웹개발자인데, 마케터입니다 — 김현",
+    title: "김현 — 웹개발 & 마케터",
     description:
       "웹사이트 제작부터 SEO, 광고 운영까지",
     url: "https://hyunkim.site",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "웹개발자인데, 마케터입니다 — 김현",
+    title: "김현 — 웹개발 & 마케터",
     description:
       "웹사이트 제작부터 SEO, 광고 운영까지",
     images: ["/og-image.jpg"],
