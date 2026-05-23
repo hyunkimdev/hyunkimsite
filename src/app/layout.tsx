@@ -26,14 +26,14 @@ const pretendard = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Hyun Kim — financial infrastructure",
+  title: "웹개발자인데, 마케터입니다 — 김현",
   description:
-    "웹개발 & 마케팅 다 하는 김현입니다. Payment infrastructure that powers your growth.",
+    "웹사이트 제작부터 SEO, 광고 운영까지",
   metadataBase: new URL("https://hyunkim.site"),
   openGraph: {
-    title: "Hyun Kim — financial infrastructure",
+    title: "웹개발자인데, 마케터입니다 — 김현",
     description:
-      "웹개발 & 마케팅 다 하는 김현입니다. Payment infrastructure that powers your growth.",
+      "웹사이트 제작부터 SEO, 광고 운영까지",
     url: "https://hyunkim.site",
     siteName: "Hyun Kim",
     images: [
@@ -48,9 +48,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hyun Kim — financial infrastructure",
+    title: "웹개발자인데, 마케터입니다 — 김현",
     description:
-      "웹개발 & 마케팅 다 하는 김현입니다. Payment infrastructure that powers your growth.",
+      "웹사이트 제작부터 SEO, 광고 운영까지",
     images: ["/og-image.jpg"],
   },
 };
