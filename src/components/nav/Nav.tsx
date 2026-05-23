@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { ChevronDown, Menu, Wand2, X } from "lucide-react";
+import { ChevronDown, Menu, X } from "lucide-react";
 import { motion } from "framer-motion";
 import { nav } from "@/content/copy";
 import { Button } from "@/components/ui/Button";
@@ -47,18 +47,9 @@ export function Nav() {
                 </button>
               </li>
             ))}
-            <li className="ml-2">
-              <button className="inline-flex items-center gap-2 px-4 h-11 rounded-md text-[16px] font-medium text-[var(--color-accent-600)] hover:bg-[var(--color-accent-50)] transition-colors">
-                <Wand2 className="h-4 w-4" strokeWidth={2.5} />
-                {nav.guideMe}
-              </button>
-            </li>
           </ul>
 
           <div className="ml-auto flex items-center gap-3">
-            <button className="hidden md:inline-flex items-center px-4 h-10 rounded-full text-[16px] font-medium text-[var(--color-ink-700)] hover:bg-[var(--color-surface-tint-2)] transition-colors">
-              {nav.signIn}
-            </button>
             <Button size="md" className="h-10 px-5 text-[15px]">{nav.contact}</Button>
             <button
               aria-label="Open menu"
@@ -101,17 +92,7 @@ export function Nav() {
                 )}
               </a>
             ))}
-            <a
-              href="#"
-              className="flex items-center gap-2 py-4 text-[18px] font-medium text-[var(--color-accent-600)] border-b border-[var(--color-border-subtle)]"
-            >
-              <Wand2 className="h-4 w-4" />
-              {nav.guideMe}
-            </a>
             <div className="mt-6 flex gap-2">
-              <Button variant="secondary" className="flex-1" withArrow={false}>
-                {nav.signIn}
-              </Button>
               <Button className="flex-1">{nav.contact}</Button>
             </div>
           </div>
