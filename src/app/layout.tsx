@@ -28,8 +28,31 @@ const pretendard = localFont({
 export const metadata: Metadata = {
   title: "Hyun Kim — financial infrastructure",
   description:
-    "Payment infrastructure that powers your growth—from your first transaction to your billionth.",
-  metadataBase: new URL("http://localhost:3000"),
+    "웹개발 & 마케팅 다 하는 김현입니다. Payment infrastructure that powers your growth.",
+  metadataBase: new URL("https://hyunkim.site"),
+  openGraph: {
+    title: "Hyun Kim — financial infrastructure",
+    description:
+      "웹개발 & 마케팅 다 하는 김현입니다. Payment infrastructure that powers your growth.",
+    url: "https://hyunkim.site",
+    siteName: "Hyun Kim",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Hyun Kim — 웹개발 & 마케팅",
+      },
+    ],
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Hyun Kim — financial infrastructure",
+    description:
+      "웹개발 & 마케팅 다 하는 김현입니다. Payment infrastructure that powers your growth.",
+    images: ["/og-image.jpg"],
+  },
 };
 
 export const viewport: Viewport = {
