@@ -3,6 +3,7 @@ import { Inter, JetBrains_Mono } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
 import { Preloader } from "@/components/preloader/Preloader";
+import { SmoothScroll } from "@/components/scroll/SmoothScroll";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -72,6 +73,7 @@ export default function RootLayout({
       className={`${inter.variable} ${jbMono.variable} ${pretendard.variable}`}
     >
       <body>
+        <SmoothScroll />
         <Preloader />
         {children}
       </body>

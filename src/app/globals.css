@@ -147,7 +147,8 @@ html {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-size-adjust: 100%;
-  scroll-behavior: smooth;
+  /* 스무스 스크롤은 Lenis 가 담당 (SmoothScroll.tsx). reduced-motion 사용자는
+     Lenis 가 꺼지고 네이티브 즉시 스크롤로 폴백된다. */
 }
 
 body {
